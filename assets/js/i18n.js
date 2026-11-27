@@ -2,6 +2,11 @@
 (function () {
   var AR = {
     "Commander via WhatsApp": "اطلب عبر واتساب",
+    "Paiement à la livraison": "الدفع عند الاستلام",
+    "Appelez ou écrivez": "اتصل أو راسلنا",
+    "Besoin d'aide ?": "تحتاج مساعدة؟",
+    "Se connecter": "تسجيل الدخول",
+    "Nom d'utilisateur": "اسم المستخدم",
     "Bonjour, je souhaite commander :": "مرحبا، أود الطلب:",
     "Boulevard d'Anfa, Casablanca 20000, Maroc": "شارع أنفا، الدار البيضاء 20000، المغرب",
     "Préc": "السابق",

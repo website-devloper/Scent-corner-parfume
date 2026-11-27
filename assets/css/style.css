@@ -12052,6 +12052,25 @@ body.sc_product_detail_page .cs_product_thumb.cs_gray_bg{ background:#f3f1ec !im
 body.sc_product_detail_page .cs_action_btns .cs_product_action{ background:rgba(0,0,0,.06) !important; color:#333 !important; }
 body.sc_product_detail_page .cs_action_btns .cs_product_action:hover{ background:var(--accent-color) !important; color:#fff !important; }
 
+/* ===== Checkout: dark-theme payment methods + order note ===== */
+.cs_checkout_form .cs_payment_methods .cs_payment_method .cs_payment_method_in{
+  background-color:#15151a !important; border:1px solid var(--sc-line) !important; }
+.cs_checkout_form .cs_payment_methods .cs_payment_method .cs_payment_method_label{ color:var(--sc-text) !important; }
+.cs_checkout_form .cs_payment_methods .cs_payment_method input:checked ~ .cs_payment_method_in{
+  border-color:var(--accent-color) !important; background-color:#1b1b22 !important; }
+.cs_checkout_form .cs_payment_methods .cs_payment_method input:checked ~ .cs_payment_method_in .cs_payment_method_label{ color:#fff !important; }
+.cs_order_summary .cs_order_note{ background-color:#15151a !important; color:var(--sc-dim) !important; border:1px solid var(--sc-line) !important; }
+
+/* ===== Cart: qty stepper on dark theme ===== */
+.cs_cart_table .cs_qty_stepper{ background:#15151a !important; border:1px solid var(--sc-line) !important; }
+.cs_cart_table .cs_qty_stepper button,
+.cs_cart_table .cs_qty_stepper .cs_qty_input{ background:transparent !important; color:#eee !important; }
+.cs_cart_table .cs_qty_stepper button:hover{ color:var(--accent-color) !important; }
+
+/* ===== Contact map: frame on dark theme ===== */
+.cs_contact_map{ background:#15151a; }
+.cs_contact_map iframe{ filter:grayscale(.2) invert(.92) hue-rotate(180deg); border:0; }
+
 /* ===== WhatsApp floating button + order buttons ===== */
 .sc_wa_float{
   position:fixed; bottom:28px; right:28px; z-index:9999;
