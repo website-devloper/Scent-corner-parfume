@@ -401,14 +401,14 @@
         var price=r.querySelector('.cs_product_price');
         var qty=r.querySelector('.cs_quantity_input');
         if(name){
-          msg+=(i+1)+'. 🧴 '+name.textContent.trim();
+          msg+=(i+1)+'. '+name.textContent.trim();
           if(price) msg+=' · '+price.textContent.trim();
-          if(qty) msg+=' × '+qty.textContent.trim();
+          if(qty) msg+=' x '+qty.textContent.trim();
           msg+='\n';
         }
       });
       var total=document.querySelector('.cs_cart_total_amount');
-      if(total) msg+='\n💰 Total : '+total.textContent.trim()+'\n';
+      if(total) msg+='\nTotal : '+total.textContent.trim()+'\n';
       msg+='\nMerci !';
       window.open('https://wa.me/212687633776?text='+encodeURIComponent(msg),'_blank');
     }

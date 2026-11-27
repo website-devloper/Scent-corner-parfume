@@ -401,17 +401,17 @@
       items.forEach(function(item,i){
         var name=item.querySelector('.cs_order_item_name');
         var qty=item.querySelector('.cs_order_item_qty');
-        if(name) msg+=(i+1)+'. 🧴 '+name.textContent.trim()+(qty?' ('+qty.textContent.trim()+')':'')+'\n';
+        if(name) msg+=(i+1)+'. '+name.textContent.trim()+(qty?' ('+qty.textContent.trim()+')':'')+'\n';
       });
       var total=document.querySelector('.cs_order_total span:last-child');
-      if(total) msg+='\n💰 Total : '+total.textContent.trim()+'\n';
+      if(total) msg+='\nTotal : '+total.textContent.trim()+'\n';
       var fname=document.getElementById('firstName');
       var lname=document.getElementById('lastName');
       var phone=document.getElementById('phoneNumber');
       var city=document.getElementById('city');
-      if(fname&&fname.value) msg+='\n👤 Nom : '+(fname.value||'')+' '+(lname?lname.value:'');
-      if(phone&&phone.value) msg+='\n📞 Tél : '+phone.value;
-      if(city&&city.value) msg+='\n📍 Ville : '+city.value;
+      if(fname&&fname.value) msg+='\nNom : '+(fname.value||'')+' '+(lname?lname.value:'');
+      if(phone&&phone.value) msg+='\nTel : '+phone.value;
+      if(city&&city.value) msg+='\nVille : '+city.value;
       msg+='\n\nMerci !';
       window.open('https://wa.me/212687633776?text='+encodeURIComponent(msg),'_blank');
     }

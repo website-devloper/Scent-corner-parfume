@@ -641,7 +641,7 @@
       var p=price?price.textContent.trim():'';
       var q=qty?qty.textContent.trim():'1';
       var msg='Bonjour, je souhaite commander :\n\n';
-      msg+='🧴 '+n+'\n💰 Prix : '+p+'\n📦 Quantité : '+q+'\n\nMerci !';
+      msg+='- Produit : '+n+'\n- Prix : '+p+'\n- Quantite : '+q+'\n\nMerci !';
       window.open('https://wa.me/212687633776?text='+encodeURIComponent(msg),'_blank');
     }
   </script>
