@@ -11836,9 +11836,35 @@ input::placeholder, textarea::placeholder{ color:#6f6f78 !important; }
 .cs_checkbox_label, .cs_filter_title{ color:#e6e6e6; }
 .cs_checkbox_box{ border-color:var(--sc-line); }
 /* Tables (cart / wishlist) */
-.cs_cart_table th, .cs_cart_table td{ color:#e6e6e6; border-color:var(--sc-line) !important; }
+.cs_cart_table th, .cs_cart_table td,
+.cs_cart_table tbody td, .cs_cart_table thead th{ color:#e6e6e6 !important; border-color:var(--sc-line) !important; }
+.cs_cart_table .cs_cart_price, .cs_cart_table .cs_cart_subtotal{ color:#ffffff !important; font-weight:600; }
 .cs_cart_table thead{ background:#121216; }
 .cs_cart_totals, .cs_order_summary, .cs_cart_totals_wrap{ background:#121216; border:1px solid var(--sc-line); }
+.cs_cart_totals_wrap .cs_cart_totals_title{ color:#fff !important; }
+.cs_cart_totals_wrap .cs_cart_totals_row{ color:#e6e6e6 !important; }
+.cs_cart_totals_wrap .cs_cart_totals_row.cs_cart_totals_grand,
+.cs_cart_totals_wrap .cs_cart_total_amount,
+.cs_cart_totals_wrap .cs_cart_subtotal_amount{ color:#fff !important; }
+/* Form labels readable on dark theme */
+.cs_checkout_form label,
+.cs_login_box .cs_login_form .cs_form_field label,
+.cs_order_tracking_wrap .cs_form_field label,
+.cs_contact_form .cs_form_field label,
+.cs_review_form .cs_form_field label,
+.cs_form_field label{ color:#e6e6e6 !important; }
+/* Login / account box text */
+.cs_login_box .cs_login_subtitle,
+.cs_login_box .cs_login_or,
+.cs_login_box .cs_login_secure,
+.cs_login_box .cs_checkbox_label,
+.cs_login_box .cs_forgot_link,
+.cs_login_box .cs_login_signup{ color:var(--sc-dim) !important; }
+.cs_login_box .cs_login_title{ color:#fff !important; }
+.cs_login_box .cs_login_signup a,
+.cs_login_box .cs_forgot_link:hover{ color:var(--accent-color) !important; }
+.cs_login_box .cs_social_login a{ background:#15151a !important; color:#dcdcdc !important; border:1px solid var(--sc-line) !important; }
+.cs_login_box .cs_social_login a:hover{ background:var(--accent-color) !important; color:#111 !important; border-color:var(--accent-color) !important; }
 /* Dividers / borders */
 hr, .cs_divider{ border-color: var(--sc-line); }
 .cs_tab_links, .cs_product_tabs{ border-color: var(--sc-line); }
