@@ -11958,8 +11958,57 @@ html[dir="rtl"] .cs_hero_style_6 .cs_slider_controller_1 .cs_controller_in{ just
 /* ===== Hero: banner fills to top (header truly transparent over it) + top padding ===== */
 .cs_hero_style_6{ padding-top: 0 !important; }
 .cs_hero_style_6 .cs_hero_content_wrap{ height: 100vh !important; max-height: 980px; align-items: center; }
-.cs_hero_style_6 .cs_hero_content{ padding-top: 220px !important; padding-bottom: 130px !important; }
-@media (max-width: 991px){ .cs_hero_style_6 .cs_hero_content{ padding-top: 170px !important; } }
+.cs_hero_style_6 .cs_hero_content{ padding-top: 280px !important; padding-bottom: 130px !important; }
+@media (max-width: 991px){ .cs_hero_style_6 .cs_hero_content{ padding-top: 220px !important; } }
+
+/* ===== Product details page: white/light background ===== */
+body.sc_product_detail_page{ background:#fff !important; color:#333 !important; }
+body.sc_product_detail_page .cs_single_product_title,
+body.sc_product_detail_page .cs_single_product_price .cs_product_price,
+body.sc_product_detail_page .cs_tab_links .cs_tab_link_item,
+body.sc_product_detail_page .cs_product_features li,
+body.sc_product_detail_page .cs_product_meta_info,
+body.sc_product_detail_page h2, body.sc_product_detail_page h3,
+body.sc_product_detail_page p, body.sc_product_detail_page span,
+body.sc_product_detail_page label, body.sc_product_detail_page li,
+body.sc_product_detail_page td, body.sc_product_detail_page th{ color:#222 !important; }
+body.sc_product_detail_page .cs_single_product_info_head .cs_product_brand{ color:#888 !important; }
+body.sc_product_detail_page .cs_single_product_price del{ color:#999 !important; }
+body.sc_product_detail_page .cs_single_product_price .cs_discount_badge{ color:#e53935 !important; }
+body.sc_product_detail_page .cs_product_stock{ color:#2e7d32 !important; }
+body.sc_product_detail_page .cs_tab_links{ border-bottom-color:#ddd !important; }
+body.sc_product_detail_page .cs_tab_links .cs_tab_link_item.active{ color:var(--accent-color) !important; border-bottom-color:var(--accent-color) !important; }
+body.sc_product_detail_page .cs_single_product_thumb_wrap,
+body.sc_product_detail_page .cs_product_thumb{ background:#f5f5f5 !important; }
+body.sc_product_detail_page .cs_size_btn{ background:#f0f0f0 !important; border-color:#ddd !important; color:#333 !important; }
+body.sc_product_detail_page .cs_size_btn.active{ background:var(--accent-color) !important; color:#fff !important; border-color:var(--accent-color) !important; }
+body.sc_product_detail_page .cs_quantity_field{ background:#f5f5f5 !important; border-color:#ddd !important; }
+body.sc_product_detail_page .cs_quantity_field button,
+body.sc_product_detail_page .cs_quantity_input{ color:#333 !important; }
+body.sc_product_detail_page .cs_btn_style_1:not(.sc_wa_order_btn){ background:var(--primary-color) !important; color:#fff !important; }
+body.sc_product_detail_page .cs_product_btn_outline{ background:transparent !important; border:1px solid #ccc !important; color:#333 !important; }
+body.sc_product_detail_page section.cs_product_details{ background:#fff !important; }
+body.sc_product_detail_page .cs_related_products{ background:#fafafa !important; }
+body.sc_product_detail_page .cs_product_thumb.cs_gray_bg{ background:#f3f1ec !important; }
+body.sc_product_detail_page .cs_product_info .cs_product_title a{ color:#222 !important; }
+body.sc_product_detail_page .cs_product_info .cs_product_brand{ color:#888 !important; }
+body.sc_product_detail_page .cs_product_info .cs_product_price{ color:#222 !important; }
+body.sc_product_detail_page .cs_site_header,
+body.sc_product_detail_page .cs_site_header *:not(.cs_nav_list a):not(.cs_mega_menu a){ /* header stays dark via its own rules */ }
+body.sc_product_detail_page .cs_footer{ background:var(--sc-bg,#0d0d0f) !important; }
+body.sc_product_detail_page .cs_footer,
+body.sc_product_detail_page .cs_footer p,
+body.sc_product_detail_page .cs_footer span,
+body.sc_product_detail_page .cs_footer a,
+body.sc_product_detail_page .cs_footer li,
+body.sc_product_detail_page .cs_footer h1,
+body.sc_product_detail_page .cs_footer h2,
+body.sc_product_detail_page .cs_footer h3,
+body.sc_product_detail_page .cs_footer h4{ color:var(--sc-text,#e0ddd5) !important; }
+body.sc_product_detail_page .cs_page_heading{ color:#fff !important; }
+body.sc_product_detail_page .cs_page_heading *{ color:#fff !important; }
+body.sc_product_detail_page .cs_breadcrumb a,
+body.sc_product_detail_page .cs_breadcrumb li{ color:rgba(255,255,255,.7) !important; }
 
 /* ===== WhatsApp floating button + order buttons ===== */
 .sc_wa_float{
