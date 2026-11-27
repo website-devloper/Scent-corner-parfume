@@ -12162,13 +12162,21 @@ body.sc_light_page .cs_page_header_style_1 .cs_header_title{ color:#fff !importa
 body.sc_light_page .cs_page_header_style_1 .cs_breadcrumb a,
 body.sc_light_page .cs_page_header_style_1 .cs_breadcrumb span{ color:rgba(255,255,255,.8) !important; }
 body.sc_light_page .cs_page_header_style_1 .cs_breadcrumb a:hover{ color:var(--accent-color) !important; }
-body.sc_light_page .cs_footer,
-body.sc_light_page .cs_footer p, body.sc_light_page .cs_footer a,
-body.sc_light_page .cs_footer li, body.sc_light_page .cs_footer span,
-body.sc_light_page .cs_footer h1,body.sc_light_page .cs_footer h2,
-body.sc_light_page .cs_footer h3,body.sc_light_page .cs_footer h4{ color:var(--sc-text,#d7d7db) !important; }
-body.sc_light_page .cs_footer_links a:hover,
-body.sc_light_page .cs_footer_contact a:hover{ color:var(--accent-color) !important; }
+body.sc_light_page .cs_footer_style_4{ background-color:#08080a !important; }
+body.sc_light_page .cs_footer_style_4 .cs_footer_widget_title{ color:#ffffff !important; }
+body.sc_light_page .cs_footer_style_4 p,
+body.sc_light_page .cs_footer_style_4 .cs_footer_widget p,
+body.sc_light_page .cs_footer_style_4 .cs_footer_links a,
+body.sc_light_page .cs_footer_style_4 .cs_footer_contact li,
+body.sc_light_page .cs_footer_style_4 .cs_footer_contact a,
+body.sc_light_page .cs_footer_style_4 li,
+body.sc_light_page .cs_footer_style_4 span,
+body.sc_light_page .cs_footer_style_4 .cs_footer_bottom,
+body.sc_light_page .cs_footer_style_4 .cs_footer_bottom *{ color:var(--sc-dim,#b8b8c0) !important; }
+body.sc_light_page .cs_footer_style_4 .cs_footer_links a:hover,
+body.sc_light_page .cs_footer_style_4 .cs_footer_contact a:hover{ color:var(--accent-color) !important; }
+body.sc_light_page .cs_footer_style_4 .cs_social_btns_style_1 a{ background:#15151a !important; color:#dcdcdc !important; border:1px solid var(--sc-line,#262630) !important; }
+body.sc_light_page .cs_footer_style_4 .cs_social_btns_style_1 a:hover{ background:var(--accent-color) !important; color:#111 !important; }
 
 /* Gray section surfaces -> light */
 body.sc_light_page .cs_gray_bg,
