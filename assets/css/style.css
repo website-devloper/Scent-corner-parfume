@@ -11988,95 +11988,95 @@ html[dir="rtl"] .cs_hero_style_6 .cs_slider_controller_1 .cs_controller_in{ just
 @media (max-width: 991px){ .cs_hero_style_6 .cs_hero_content{ padding-top: 220px !important; } }
 
 /* ===== Product details page: white/light background ===== */
-body.sc_product_detail_page{ background:#fff !important; color:#333 !important; }
-body.sc_product_detail_page .cs_single_product_title,
-body.sc_product_detail_page .cs_single_product_price .cs_product_price,
-body.sc_product_detail_page .cs_tab_links .cs_tab_link_item,
-body.sc_product_detail_page .cs_product_features li,
-body.sc_product_detail_page .cs_product_meta_info,
-body.sc_product_detail_page h2, body.sc_product_detail_page h3,
-body.sc_product_detail_page p, body.sc_product_detail_page span,
-body.sc_product_detail_page label, body.sc_product_detail_page li,
-body.sc_product_detail_page td, body.sc_product_detail_page th{ color:#222 !important; }
-body.sc_product_detail_page .cs_single_product_info_head .cs_product_brand{ color:#888 !important; }
-body.sc_product_detail_page .cs_single_product_price del{ color:#999 !important; }
-body.sc_product_detail_page .cs_single_product_price .cs_discount_badge{ color:#e53935 !important; }
-body.sc_product_detail_page .cs_product_stock{ color:#2e7d32 !important; }
-body.sc_product_detail_page .cs_tab_links{ border-bottom-color:#ddd !important; }
-body.sc_product_detail_page .cs_tab_links .cs_tab_link_item.active{ color:var(--accent-color) !important; border-bottom-color:var(--accent-color) !important; }
-body.sc_product_detail_page .cs_single_product_thumb_wrap,
-body.sc_product_detail_page .cs_product_thumb{ background:#f5f5f5 !important; }
-body.sc_product_detail_page .cs_size_btn{ background:#f0f0f0 !important; border-color:#ddd !important; color:#333 !important; }
-body.sc_product_detail_page .cs_size_btn.active{ background:var(--accent-color) !important; color:#fff !important; border-color:var(--accent-color) !important; }
-body.sc_product_detail_page .cs_quantity_field{ background:#f5f5f5 !important; border-color:#ddd !important; }
-body.sc_product_detail_page .cs_quantity_field button,
-body.sc_product_detail_page .cs_quantity_input{ color:#333 !important; }
-body.sc_product_detail_page .cs_btn_style_1:not(.sc_wa_order_btn){ background:var(--primary-color) !important; color:#fff !important; }
-body.sc_product_detail_page .cs_product_btn_outline{ background:transparent !important; border:1px solid #ccc !important; color:#333 !important; }
-body.sc_product_detail_page section.cs_product_details{ background:#fff !important; }
-body.sc_product_detail_page .cs_related_products{ background:#fafafa !important; }
-body.sc_product_detail_page .cs_product_thumb.cs_gray_bg{ background:#f3f1ec !important; }
-body.sc_product_detail_page .cs_product_info .cs_product_title a{ color:#222 !important; }
-body.sc_product_detail_page .cs_product_info .cs_product_brand{ color:#888 !important; }
-body.sc_product_detail_page .cs_product_info .cs_product_price{ color:#222 !important; }
-body.sc_product_detail_page .cs_site_header,
-body.sc_product_detail_page .cs_site_header *:not(.cs_nav_list a):not(.cs_mega_menu a){ /* header stays dark via its own rules */ }
-body.sc_product_detail_page .cs_footer{ background:var(--sc-bg,#0d0d0f) !important; }
-body.sc_product_detail_page .cs_footer,
-body.sc_product_detail_page .cs_footer p,
-body.sc_product_detail_page .cs_footer span,
-body.sc_product_detail_page .cs_footer a,
-body.sc_product_detail_page .cs_footer li,
-body.sc_product_detail_page .cs_footer h1,
-body.sc_product_detail_page .cs_footer h2,
-body.sc_product_detail_page .cs_footer h3,
-body.sc_product_detail_page .cs_footer h4{ color:var(--sc-text,#e0ddd5) !important; }
-body.sc_product_detail_page .cs_page_heading{ color:#fff !important; }
-body.sc_product_detail_page .cs_page_heading *{ color:#fff !important; }
-body.sc_product_detail_page .cs_breadcrumb a,
-body.sc_product_detail_page .cs_breadcrumb li{ color:rgba(255,255,255,.7) !important; }
+body.sc_light_page{ background:#fff !important; color:#333 !important; }
+body.sc_light_page .cs_single_product_title,
+body.sc_light_page .cs_single_product_price .cs_product_price,
+body.sc_light_page .cs_tab_links .cs_tab_link_item,
+body.sc_light_page .cs_product_features li,
+body.sc_light_page .cs_product_meta_info,
+body.sc_light_page h2, body.sc_light_page h3,
+body.sc_light_page p, body.sc_light_page span,
+body.sc_light_page label, body.sc_light_page li,
+body.sc_light_page td, body.sc_light_page th{ color:#222 !important; }
+body.sc_light_page .cs_single_product_info_head .cs_product_brand{ color:#888 !important; }
+body.sc_light_page .cs_single_product_price del{ color:#999 !important; }
+body.sc_light_page .cs_single_product_price .cs_discount_badge{ color:#e53935 !important; }
+body.sc_light_page .cs_product_stock{ color:#2e7d32 !important; }
+body.sc_light_page .cs_tab_links{ border-bottom-color:#ddd !important; }
+body.sc_light_page .cs_tab_links .cs_tab_link_item.active{ color:var(--accent-color) !important; border-bottom-color:var(--accent-color) !important; }
+body.sc_light_page .cs_single_product_thumb_wrap,
+body.sc_light_page .cs_product_thumb{ background:#f5f5f5 !important; }
+body.sc_light_page .cs_size_btn{ background:#f0f0f0 !important; border-color:#ddd !important; color:#333 !important; }
+body.sc_light_page .cs_size_btn.active{ background:var(--accent-color) !important; color:#fff !important; border-color:var(--accent-color) !important; }
+body.sc_light_page .cs_quantity_field{ background:#f5f5f5 !important; border-color:#ddd !important; }
+body.sc_light_page .cs_quantity_field button,
+body.sc_light_page .cs_quantity_input{ color:#333 !important; }
+body.sc_light_page .cs_btn_style_1:not(.sc_wa_order_btn){ background:var(--primary-color) !important; color:#fff !important; }
+body.sc_light_page .cs_product_btn_outline{ background:transparent !important; border:1px solid #ccc !important; color:#333 !important; }
+body.sc_light_page section.cs_product_details{ background:#fff !important; }
+body.sc_light_page .cs_related_products{ background:#fafafa !important; }
+body.sc_light_page .cs_product_thumb.cs_gray_bg{ background:#f3f1ec !important; }
+body.sc_light_page .cs_product_info .cs_product_title a{ color:#222 !important; }
+body.sc_light_page .cs_product_info .cs_product_brand{ color:#888 !important; }
+body.sc_light_page .cs_product_info .cs_product_price{ color:#222 !important; }
+body.sc_light_page .cs_site_header,
+body.sc_light_page .cs_site_header *:not(.cs_nav_list a):not(.cs_mega_menu a){ /* header stays dark via its own rules */ }
+body.sc_light_page .cs_footer{ background:var(--sc-bg,#0d0d0f) !important; }
+body.sc_light_page .cs_footer,
+body.sc_light_page .cs_footer p,
+body.sc_light_page .cs_footer span,
+body.sc_light_page .cs_footer a,
+body.sc_light_page .cs_footer li,
+body.sc_light_page .cs_footer h1,
+body.sc_light_page .cs_footer h2,
+body.sc_light_page .cs_footer h3,
+body.sc_light_page .cs_footer h4{ color:var(--sc-text,#e0ddd5) !important; }
+body.sc_light_page .cs_page_heading{ color:#fff !important; }
+body.sc_light_page .cs_page_heading *{ color:#fff !important; }
+body.sc_light_page .cs_breadcrumb a,
+body.sc_light_page .cs_breadcrumb li{ color:rgba(255,255,255,.7) !important; }
 
 /* Review summary box */
-body.sc_product_detail_page .cs_review_summary.cs_gray_bg{ background:#f5f3ef !important; border-radius:12px; }
-body.sc_product_detail_page .cs_review_score_value{ color:#222 !important; }
-body.sc_product_detail_page .cs_review_score_count{ color:#666 !important; }
-body.sc_product_detail_page .cs_progress_label{ color:#555 !important; }
-body.sc_product_detail_page .cs_review_percentage{ color:#555 !important; }
-body.sc_product_detail_page .cs_progress{ background:#e0dcd5 !important; }
-body.sc_product_detail_page .cs_progress_in{ background:var(--accent-color) !important; }
+body.sc_light_page .cs_review_summary.cs_gray_bg{ background:#f5f3ef !important; border-radius:12px; }
+body.sc_light_page .cs_review_score_value{ color:#222 !important; }
+body.sc_light_page .cs_review_score_count{ color:#666 !important; }
+body.sc_light_page .cs_progress_label{ color:#555 !important; }
+body.sc_light_page .cs_review_percentage{ color:#555 !important; }
+body.sc_light_page .cs_progress{ background:#e0dcd5 !important; }
+body.sc_light_page .cs_progress_in{ background:var(--accent-color) !important; }
 
 /* Individual reviews */
-body.sc_product_detail_page .cs_review_item{ border-bottom-color:#eee !important; }
-body.sc_product_detail_page .cs_review_author{ color:#222 !important; }
-body.sc_product_detail_page .cs_review_meta{ color:#888 !important; }
-body.sc_product_detail_page .cs_review_text{ color:#444 !important; }
-body.sc_product_detail_page .cs_review_badge{ color:#2e7d32 !important; }
+body.sc_light_page .cs_review_item{ border-bottom-color:#eee !important; }
+body.sc_light_page .cs_review_author{ color:#222 !important; }
+body.sc_light_page .cs_review_meta{ color:#888 !important; }
+body.sc_light_page .cs_review_text{ color:#444 !important; }
+body.sc_light_page .cs_review_badge{ color:#2e7d32 !important; }
 
 /* Review form */
-body.sc_product_detail_page .cs_review_form_title{ color:#222 !important; }
-body.sc_product_detail_page .cs_review_form input,
-body.sc_product_detail_page .cs_review_form textarea{ background:#f9f9f9 !important; border:1px solid #ddd !important; color:#333 !important; }
-body.sc_product_detail_page .cs_review_form input::placeholder,
-body.sc_product_detail_page .cs_review_form textarea::placeholder{ color:#aaa !important; }
-body.sc_product_detail_page .cs_review_form label{ color:#444 !important; }
-body.sc_product_detail_page .cs_review_field label{ color:#444 !important; }
+body.sc_light_page .cs_review_form_title{ color:#222 !important; }
+body.sc_light_page .cs_review_form input,
+body.sc_light_page .cs_review_form textarea{ background:#f9f9f9 !important; border:1px solid #ddd !important; color:#333 !important; }
+body.sc_light_page .cs_review_form input::placeholder,
+body.sc_light_page .cs_review_form textarea::placeholder{ color:#aaa !important; }
+body.sc_light_page .cs_review_form label{ color:#444 !important; }
+body.sc_light_page .cs_review_field label{ color:#444 !important; }
 
 /* Stars in reviews */
-body.sc_product_detail_page .cs_rating i{ color:var(--accent-color) !important; }
-body.sc_product_detail_page .cs_rating_input i{ color:#ccc !important; }
-body.sc_product_detail_page .cs_rating_input i.active,
-body.sc_product_detail_page .cs_rating_input i:hover{ color:var(--accent-color) !important; }
+body.sc_light_page .cs_rating i{ color:var(--accent-color) !important; }
+body.sc_light_page .cs_rating_input i{ color:#ccc !important; }
+body.sc_light_page .cs_rating_input i.active,
+body.sc_light_page .cs_rating_input i:hover{ color:var(--accent-color) !important; }
 
 /* Description tab content */
-body.sc_product_detail_page .cs_tab td,
-body.sc_product_detail_page .cs_tab th{ border-color:#eee !important; }
-body.sc_product_detail_page .cs_tab{ border-color:#eee !important; }
+body.sc_light_page .cs_tab td,
+body.sc_light_page .cs_tab th{ border-color:#eee !important; }
+body.sc_light_page .cs_tab{ border-color:#eee !important; }
 
 /* Related products section */
-body.sc_product_detail_page .cs_section_heading h2{ color:#222 !important; }
-body.sc_product_detail_page .cs_product_thumb.cs_gray_bg{ background:#f3f1ec !important; }
-body.sc_product_detail_page .cs_action_btns .cs_product_action{ background:rgba(0,0,0,.06) !important; color:#333 !important; }
-body.sc_product_detail_page .cs_action_btns .cs_product_action:hover{ background:var(--accent-color) !important; color:#fff !important; }
+body.sc_light_page .cs_section_heading h2{ color:#222 !important; }
+body.sc_light_page .cs_product_thumb.cs_gray_bg{ background:#f3f1ec !important; }
+body.sc_light_page .cs_action_btns .cs_product_action{ background:rgba(0,0,0,.06) !important; color:#333 !important; }
+body.sc_light_page .cs_action_btns .cs_product_action:hover{ background:var(--accent-color) !important; color:#fff !important; }
 
 /* ===== Checkout: dark-theme payment methods + order note ===== */
 .cs_checkout_form .cs_payment_methods .cs_payment_method .cs_payment_method_in{
@@ -12129,3 +12129,157 @@ html[dir="rtl"] .sc_wa_float{ right:auto; left:28px; }
   .sc_wa_float svg{ width:28px; height:28px; }
   html[dir="rtl"] .sc_wa_float{ right:auto; left:20px; }
 }
+
+/* ======================================================================
+   SCENT CORNER — LIGHT PAGE THEME (all pages except home)
+   Applies on <body class="sc_light_page">. Header, footer and the page
+   heading banner stay dark (brand chrome); the content area is white.
+   ====================================================================== */
+body.sc_light_page{ background:#ffffff !important; color:#333 !important; }
+body.sc_light_page main,
+body.sc_light_page section:not(.cs_page_header_style_1):not(.cs_hero_style_6):not(.cs_bg_filed),
+body.sc_light_page .cs_shop_section,
+body.sc_light_page .cs_cart_section,
+body.sc_light_page .cs_checkout_section,
+body.sc_light_page .cs_login_section,
+body.sc_light_page .cs_contact_section,
+body.sc_light_page .cs_faq_section,
+body.sc_light_page .cs_blog_details_section,
+body.sc_light_page .cs_terms_section,
+body.sc_light_page .cs_about_style_6,
+body.sc_light_page .cs_order_tracking_section{ background:#ffffff !important; }
+body.sc_light_page h1,body.sc_light_page h2,body.sc_light_page h3,
+body.sc_light_page h4,body.sc_light_page h5,body.sc_light_page h6{ color:#1a1a1a !important; }
+body.sc_light_page p,body.sc_light_page span,body.sc_light_page li,
+body.sc_light_page td,body.sc_light_page label{ color:#333; }
+body.sc_light_page .cs_section_desc,body.sc_light_page .cs_secondary_color{ color:#666 !important; }
+body.sc_light_page .cs_primary_color{ color:#1a1a1a !important; }
+
+/* Keep header / footer / page banner dark */
+body.sc_light_page .cs_page_header_style_1,
+body.sc_light_page .cs_page_header_style_1 *{ color:#fff !important; }
+body.sc_light_page .cs_page_header_style_1 .cs_header_title{ color:#fff !important; }
+body.sc_light_page .cs_page_header_style_1 .cs_breadcrumb a,
+body.sc_light_page .cs_page_header_style_1 .cs_breadcrumb span{ color:rgba(255,255,255,.8) !important; }
+body.sc_light_page .cs_page_header_style_1 .cs_breadcrumb a:hover{ color:var(--accent-color) !important; }
+body.sc_light_page .cs_footer,
+body.sc_light_page .cs_footer p, body.sc_light_page .cs_footer a,
+body.sc_light_page .cs_footer li, body.sc_light_page .cs_footer span,
+body.sc_light_page .cs_footer h1,body.sc_light_page .cs_footer h2,
+body.sc_light_page .cs_footer h3,body.sc_light_page .cs_footer h4{ color:var(--sc-text,#d7d7db) !important; }
+body.sc_light_page .cs_footer_links a:hover,
+body.sc_light_page .cs_footer_contact a:hover{ color:var(--accent-color) !important; }
+
+/* Gray section surfaces -> light */
+body.sc_light_page .cs_gray_bg,
+body.sc_light_page .cs_gray5_bg,
+body.sc_light_page .cs_gray6_bg,
+body.sc_light_page .cs_white_bg{ background-color:#f6f4ef !important; }
+body.sc_light_page .cs_footer.cs_gray_bg,
+body.sc_light_page .cs_footer_style_4.cs_gray_bg{ background-color:#08080a !important; }
+
+/* Forms / inputs */
+body.sc_light_page input,
+body.sc_light_page textarea,
+body.sc_light_page select,
+body.sc_light_page .nice-select,
+body.sc_light_page .cs_coupon_input,
+body.sc_light_page .cs_qty_input{ background:#f7f7f7 !important; color:#222 !important; border:1px solid #ddd !important; }
+body.sc_light_page input::placeholder,
+body.sc_light_page textarea::placeholder{ color:#999 !important; }
+body.sc_light_page .cs_form_field label,
+body.sc_light_page .cs_checkout_form label,
+body.sc_light_page .cs_login_box .cs_login_form .cs_form_field label,
+body.sc_light_page .cs_contact_form .cs_form_field label,
+body.sc_light_page .cs_order_tracking_wrap .cs_form_field label{ color:#333 !important; }
+body.sc_light_page .nice-select .list{ background:#fff !important; color:#222 !important; border:1px solid #eee !important; }
+body.sc_light_page .nice-select .option:hover,
+body.sc_light_page .nice-select .option.selected{ background:#f2efe8 !important; }
+
+/* Buttons */
+body.sc_light_page .cs_btn_style_1.cs_primary_bg{ background:var(--accent-color) !important; color:#1a1a1a !important; }
+body.sc_light_page .cs_btn_style_1.cs_primary_bg:hover{ background:#1a1a1a !important; color:#fff !important; }
+
+/* Cart / wishlist table */
+body.sc_light_page .cs_cart_table th,
+body.sc_light_page .cs_cart_table td,
+body.sc_light_page .cs_cart_table tbody td,
+body.sc_light_page .cs_cart_table thead th{ color:#2a2a2a !important; border-color:#eee !important; }
+body.sc_light_page .cs_cart_table thead{ background:#f6f4ef !important; }
+body.sc_light_page .cs_cart_table .cs_cart_price,
+body.sc_light_page .cs_cart_table .cs_cart_subtotal{ color:#1a1a1a !important; }
+body.sc_light_page .cs_cart_table .cs_cart_product .cs_cart_thumb{ background:#f3f1ec !important; }
+body.sc_light_page .cs_cart_table .cs_qty_stepper{ background:#f7f7f7 !important; border:1px solid #ddd !important; }
+body.sc_light_page .cs_cart_table .cs_qty_stepper button,
+body.sc_light_page .cs_cart_table .cs_qty_stepper .cs_qty_input{ background:transparent !important; color:#222 !important; }
+body.sc_light_page .cs_cart_totals,
+body.sc_light_page .cs_order_summary,
+body.sc_light_page .cs_cart_totals_wrap{ background:#f6f4ef !important; border:1px solid #e6e1d6 !important; }
+body.sc_light_page .cs_cart_totals_wrap .cs_cart_totals_title,
+body.sc_light_page .cs_cart_totals_wrap .cs_cart_totals_row,
+body.sc_light_page .cs_cart_totals_wrap .cs_cart_total_amount,
+body.sc_light_page .cs_cart_totals_wrap .cs_cart_subtotal_amount,
+body.sc_light_page .cs_order_summary *{ color:#222 !important; }
+
+/* Checkout payment methods + note */
+body.sc_light_page .cs_checkout_form .cs_payment_methods .cs_payment_method .cs_payment_method_in{ background:#f7f7f7 !important; border:1px solid #ddd !important; }
+body.sc_light_page .cs_checkout_form .cs_payment_methods .cs_payment_method .cs_payment_method_label{ color:#333 !important; }
+body.sc_light_page .cs_checkout_form .cs_payment_methods .cs_payment_method input:checked ~ .cs_payment_method_in{ border-color:var(--accent-color) !important; background:#faf7f0 !important; }
+body.sc_light_page .cs_checkout_form .cs_payment_methods .cs_payment_method input:checked ~ .cs_payment_method_in .cs_payment_method_label{ color:#1a1a1a !important; }
+body.sc_light_page .cs_order_summary .cs_order_note{ background:#faf7f0 !important; color:#555 !important; border:1px solid #e6e1d6 !important; }
+
+/* Login box */
+body.sc_light_page .cs_login_box .cs_login_title{ color:#1a1a1a !important; }
+body.sc_light_page .cs_login_box .cs_login_subtitle,
+body.sc_light_page .cs_login_box .cs_login_or,
+body.sc_light_page .cs_login_box .cs_login_secure,
+body.sc_light_page .cs_login_box .cs_checkbox_label,
+body.sc_light_page .cs_login_box .cs_forgot_link,
+body.sc_light_page .cs_login_box .cs_login_signup{ color:#666 !important; }
+body.sc_light_page .cs_login_box .cs_login_signup a,
+body.sc_light_page .cs_login_box .cs_forgot_link:hover{ color:var(--accent-color) !important; }
+body.sc_light_page .cs_login_box .cs_social_login a{ background:#f3f3f3 !important; color:#333 !important; border:1px solid #ddd !important; }
+body.sc_light_page .cs_login_box .cs_social_login a:hover{ background:var(--accent-color) !important; color:#1a1a1a !important; border-color:var(--accent-color) !important; }
+body.sc_light_page .cs_checkbox_box{ border-color:#bbb !important; }
+
+/* FAQ accordion + filters */
+body.sc_light_page .cs_accordian,
+body.sc_light_page .cs_accordian_head,
+body.sc_light_page .cs_faq_item{ border-color:#eee !important; }
+body.sc_light_page .cs_accordian_title,
+body.sc_light_page .cs_accordian_toggle{ color:#1a1a1a !important; }
+body.sc_light_page .cs_accordian_body,
+body.sc_light_page .cs_accordian_body p{ color:#555 !important; }
+body.sc_light_page .cs_filter_btn{ color:#777 !important; }
+body.sc_light_page .cs_filter_btn.active,
+body.sc_light_page .cs_filter_btn:hover{ color:var(--accent-color) !important; }
+
+/* Product cards (shop / related) */
+body.sc_light_page .cs_product_thumb.cs_gray_bg{ background:#f3f1ec !important; }
+body.sc_light_page .cs_product_title a{ color:#1a1a1a !important; }
+body.sc_light_page .cs_product_title a:hover{ color:var(--accent-color) !important; }
+body.sc_light_page .cs_product_brand{ color:#888 !important; }
+body.sc_light_page .cs_product_price{ color:#1a1a1a !important; }
+body.sc_light_page .cs_action_btns .cs_product_action{ background:#fff !important; color:#222 !important; box-shadow:0 2px 10px rgba(0,0,0,.08); }
+body.sc_light_page .cs_action_btns .cs_product_action:hover{ background:var(--accent-color) !important; color:#1a1a1a !important; }
+
+/* Filter sidebar (shop) */
+body.sc_light_page .cs_product_filter_sidebar.cs_white_bg{ background:#faf9f6 !important; border-left:1px solid #eee !important; }
+body.sc_light_page .cs_checkbox_label,
+body.sc_light_page .cs_filter_title{ color:#333 !important; }
+
+/* Dividers */
+body.sc_light_page hr,
+body.sc_light_page .cs_divider{ border-color:#eee !important; }
+
+/* Contact map: normal colors on light pages */
+body.sc_light_page .cs_contact_map{ background:#f6f4ef; }
+body.sc_light_page .cs_contact_map iframe{ filter:none; }
+
+/* About page stat / cards */
+body.sc_light_page .cs_about_card.cs_gray_bg,
+body.sc_light_page .cs_about_stats.cs_gray5_bg{ border:1px solid #eee !important; }
+
+/* Marquee band on light pages */
+body.sc_light_page .cs_marquee_section.cs_border_bg{ background:#f6f4ef !important; border-color:#eee !important; }
+body.sc_light_page .cs_marquee_text{ color:#1a1a1a !important; }
