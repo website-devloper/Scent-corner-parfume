@@ -11960,3 +11960,36 @@ html[dir="rtl"] .cs_hero_style_6 .cs_slider_controller_1 .cs_controller_in{ just
 .cs_hero_style_6 .cs_hero_content_wrap{ height: 100vh !important; max-height: 980px; align-items: center; }
 .cs_hero_style_6 .cs_hero_content{ padding-top: 220px !important; padding-bottom: 130px !important; }
 @media (max-width: 991px){ .cs_hero_style_6 .cs_hero_content{ padding-top: 170px !important; } }
+
+/* ===== WhatsApp floating button + order buttons ===== */
+.sc_wa_float{
+  position:fixed; bottom:28px; right:28px; z-index:9999;
+  width:60px; height:60px; border-radius:50%;
+  background:#25D366; color:#fff;
+  display:flex; align-items:center; justify-content:center;
+  box-shadow:0 4px 16px rgba(37,211,102,.45);
+  transition:transform .2s, box-shadow .2s;
+  text-decoration:none;
+}
+.sc_wa_float:hover{ transform:scale(1.1); box-shadow:0 6px 24px rgba(37,211,102,.55); color:#fff; }
+.sc_wa_float svg{ width:32px; height:32px; fill:#fff; }
+html[dir="rtl"] .sc_wa_float{ right:auto; left:28px; }
+
+.sc_wa_order_btn{
+  display:inline-flex; align-items:center; gap:10px;
+  background:#25D366; color:#fff; border:none; border-radius:8px;
+  padding:14px 28px; font-size:16px; font-weight:600;
+  cursor:pointer; transition:background .2s, transform .15s;
+  text-decoration:none;
+}
+.sc_wa_order_btn:hover{ background:#1ebe57; transform:translateY(-1px); color:#fff; }
+.sc_wa_order_btn svg{ width:22px; height:22px; fill:#fff; flex-shrink:0; }
+
+.sc_wa_order_btn.sc_wa_cart_btn{
+  width:100%; justify-content:center; margin-top:12px;
+}
+@media(max-width:575px){
+  .sc_wa_float{ bottom:20px; right:20px; width:52px; height:52px; }
+  .sc_wa_float svg{ width:28px; height:28px; }
+  html[dir="rtl"] .sc_wa_float{ right:auto; left:20px; }
+}

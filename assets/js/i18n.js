@@ -1,6 +1,8 @@
 /* Scent Corner · language switcher (Français default / العربية RTL) */
 (function () {
   var AR = {
+    "Commander via WhatsApp": "اطلب عبر واتساب",
+    "Bonjour, je souhaite commander :": "مرحبا، أود الطلب:",
     "Boulevard d'Anfa, Casablanca 20000, Maroc": "شارع أنفا، الدار البيضاء 20000، المغرب",
     "Préc": "السابق",
     "Suiv": "التالي",
