@@ -11954,3 +11954,9 @@ html[dir="rtl"] .cs_slider_nav{ gap:6px; }
 
 /* ===== RTL: move hero prev/next controls to the left ===== */
 html[dir="rtl"] .cs_hero_style_6 .cs_slider_controller_1 .cs_controller_in{ justify-content: flex-end; }
+
+/* ===== Hero: banner fills to top (header truly transparent over it) + top padding ===== */
+.cs_hero_style_6{ padding-top: 0 !important; }
+.cs_hero_style_6 .cs_hero_content_wrap{ height: 100vh !important; max-height: 980px; align-items: center; }
+.cs_hero_style_6 .cs_hero_content{ padding-top: 220px !important; padding-bottom: 130px !important; }
+@media (max-width: 991px){ .cs_hero_style_6 .cs_hero_content{ padding-top: 170px !important; } }
