@@ -11671,7 +11671,7 @@ label {
 .sc_promo_card { position: relative; border-radius: 10px; overflow: hidden; min-height: 300px; display: flex; align-items: center; }
 .sc_promo_card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s ease; }
 .sc_promo_card:hover img { transform: scale(1.06); }
-.sc_promo_card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,15,15,0.72) 0%, rgba(15,15,15,0.15) 100%); z-index: 1; }
+.sc_promo_card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,10,0.88) 0%, rgba(10,10,10,0.6) 45%, rgba(10,10,10,0.25) 100%); z-index: 1; }
 .sc_promo_body { position: relative; z-index: 2; padding: 40px; max-width: 70%; }
 .sc_promo_body .sc_promo_label { display: block; text-transform: uppercase; letter-spacing: 2px; font-size: 12px; color: var(--accent-color); font-weight: 600; margin: 0 0 10px; }
 .sc_promo_body .sc_promo_title { display: block; font-family: var(--primary-font); color: #fff; font-size: 28px; font-weight: 600; margin: 0 0 18px; line-height: 1.2; }
@@ -12147,7 +12147,16 @@ body.sc_light_page .cs_faq_section,
 body.sc_light_page .cs_blog_details_section,
 body.sc_light_page .cs_terms_section,
 body.sc_light_page .cs_about_style_6,
-body.sc_light_page .cs_order_tracking_section{ background:#ffffff !important; }
+body.sc_light_page .cs_categories_section,
+body.sc_light_page .cs_blog_section,
+body.sc_light_page .cs_error_section,
+body.sc_light_page .cs_team_section,
+body.sc_light_page .cs_order_tracking_section,
+body.sc_light_page .cs_order_state_section{ background:#ffffff !important; }
+body.sc_light_page .cs_category_card .cs_category_name{ color:#1a1a1a !important; }
+body.sc_light_page .cs_category_card:hover .cs_category_name{ color:var(--accent-color) !important; }
+body.sc_light_page .cs_category_card .cs_category_count{ color:#888 !important; }
+body.sc_light_page .cs_category_card .cs_category_thumb{ background:#f3f1ec !important; }
 body.sc_light_page h1,body.sc_light_page h2,body.sc_light_page h3,
 body.sc_light_page h4,body.sc_light_page h5,body.sc_light_page h6{ color:#1a1a1a !important; }
 body.sc_light_page p,body.sc_light_page span,body.sc_light_page li,
@@ -12291,3 +12300,19 @@ body.sc_light_page .cs_about_stats.cs_gray5_bg{ border:1px solid #eee !important
 /* Marquee band on light pages */
 body.sc_light_page .cs_marquee_section.cs_border_bg{ background:#f6f4ef !important; border-color:#eee !important; }
 body.sc_light_page .cs_marquee_text{ color:#1a1a1a !important; }
+
+/* ===== Footer contact label contrast (all pages — footer is always dark) ===== */
+.cs_footer_style_4 .cs_footer_contact li{ color:#e2e2e6 !important; }
+.cs_footer_style_4 .cs_footer_contact li span{ color:#9a9aa2 !important; }
+.cs_footer_style_4 .cs_footer_contact a{ color:#e2e2e6 !important; }
+.cs_footer_style_4 .cs_footer_contact a:hover{ color:var(--accent-color) !important; }
+body.sc_light_page .cs_footer_style_4 .cs_footer_contact li,
+body.sc_light_page .cs_footer_style_4 .cs_footer_contact a{ color:#e2e2e6 !important; }
+body.sc_light_page .cs_footer_style_4 .cs_footer_contact li span{ color:#a8a8b0 !important; }
+
+/* ===== Shop promo banner text readability ===== */
+.sc_promo_body .sc_promo_title{ text-shadow:0 2px 14px rgba(0,0,0,.6); }
+.sc_promo_body .sc_promo_link{ text-shadow:0 1px 10px rgba(0,0,0,.6); }
+body.sc_light_page .sc_promo_body .sc_promo_title,
+body.sc_light_page .sc_promo_body .sc_promo_link{ color:#ffffff !important; }
+body.sc_light_page .sc_promo_body .sc_promo_label{ color:var(--accent-color) !important; }
